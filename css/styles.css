@@ -102,7 +102,7 @@ button { font: inherit; color: inherit; }
   .page { padding-top: 16px; }
   .part { width: auto; padding: 0 20px 0 72px; }
 
-  .intro { display: grid; height: auto; padding-bottom: 72px; }
+  .intro { display: grid; grid-template-columns: minmax(0, 1fr); height: auto; padding-bottom: 72px; }
   .top-line { left: 40vw; top: 32px; }
   .heading { position: static; }
   .heading p { line-height: 28px; }
